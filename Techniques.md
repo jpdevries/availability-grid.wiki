@@ -27,7 +27,7 @@ Which results in:
 
 ![](http://j4p.us/0E2f2Q0p323N/Screen%20Shot%202016-06-15%20at%201.18.58%20PM.png)
 
-## Custom Styled Native `<input type="checkbox">`
+## Custom Styled `<input type="checkbox">`
 
 ![](http://j4p.us/380t1E302A0l/Screen%20Shot%202016-06-16%20at%204.55.12%20AM.png)  
 
