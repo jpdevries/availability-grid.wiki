@@ -12,4 +12,17 @@ bower install spectacular --save-dev
 }
 ```
 
+Which results in:
+
+```css
+.a11y-hidden {
+  position: absolute;
+  height: 1px; width: 1px; 
+  overflow: hidden;
+  top:0;
+  clip: rect(1px 1px 1px 1px); /* IE6, IE7 */
+  clip: rect(1px, 1px, 1px, 1px);
+}
+```
+
 ![](http://j4p.us/0E2f2Q0p323N/Screen%20Shot%202016-06-15%20at%201.18.58%20PM.png)
